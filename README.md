@@ -1,77 +1,68 @@
-💼 Job Seeker Portal (MERN Stack)
+# CareerLink: Job Portal (MERN)
 
-A full-stack Job Seeker & Employer Portal built using the MERN Stack where employers can post jobs and manage applications, and job seekers can browse jobs, apply, and manage their profiles.
+A role-based recruitment platform where job seekers apply for jobs, employers manage them, and a super admin oversees the portal.
 
-🚀 Live Features
-🔐 Authentication
+## Features
 
-User signup & login
+**Job seeker**
+- Browse jobs and apply with an uploaded resume
+- Track application status
+- Manage profile and photo, and use the resume builder
 
-JWT-based authentication
+**Employer**
+- Post, edit, delete and restore jobs
+- Review applications and update their status
 
-Role-based access (Employer / Seeker)
+**Super admin**
+- View seekers, employers, jobs and applications
+- Delete and restore users
 
-🧑‍💼 Employer Features
+## Security
+- JWT authentication and role-based access
+- Passwords hashed with bcrypt, minimum 6 characters
+- Password reset by email, with a link that expires in 15 minutes
+- Rate limiting on the API, login and password reset
+- Deleted accounts are blocked on protected routes
 
-Post new job listings
+## Tech stack
+React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, Cloudinary, Nodemailer
 
-View all posted jobs
+## Run locally
 
-View applications separately for each job
+```bash
+git clone https://github.com/Om-prakash001/careerlink.git
+cd careerlink
+```
 
-Accept or reject applicants
+Create `Server/.env`:
 
-Delete jobs
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_long_random_secret
+FRONTEND_URL=http://localhost:5173
+EMAIL_USER=your_email
+EMAIL_PASS=your_app_password
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+```
 
-👩‍💻 Job Seeker Features
+Start the backend:
 
-Browse all available jobs
+```bash
+cd Server
+npm install
+npm start
+```
 
-Search jobs by title and location
+Start the frontend in a second terminal:
 
-View detailed job description
+```bash
+cd client
+npm install
+npm run dev
+```
 
-Apply to jobs
-
-Track application status
-
-Manage profile & upload resume
-
-🎨 UI / UX
-
-Modern responsive UI with Tailwind CSS
-
-Clean dashboards for Employer & Seeker
-
-Toast notifications for actions
-
-Beautiful job cards & detail pages
-
-🛠️ Tech Stack
-Frontend
-
-React.js
-
-Vite
-
-Tailwind CSS
-
-React Router
-
-Axios
-
-Lucide Icons
-
-React Hot Toast
-
-Backend
-
-Node.js
-
-Express.js
-
-MongoDB (Mongoose)
-
-JWT Authentication
-
-Multer (file uploads)
+## Screenshots
+_Coming soon_
