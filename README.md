@@ -72,7 +72,7 @@ npm run dev
 ### Job list
 ![Job list](screenshots/jobs.png)
 
-### Seeker applications
+### Seeker dashboard
 ![Seeker applications](screenshots/jobseeker.png)
 
 ### Employer dashboard
