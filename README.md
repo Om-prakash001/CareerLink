@@ -65,4 +65,18 @@ npm run dev
 ```
 
 ## Screenshots
-_Coming soon_
+
+### Home page
+![Home page](screenshots/home.png)
+
+### Job list
+![Job list](screenshots/jobs.png)
+
+### Seeker applications
+![Seeker applications](screenshots/jobseeker.png)
+
+### Employer dashboard
+![Employer dashboard](screenshots/employer.png)
+
+### Admin dashboard
+![Admin dashboard](screenshots/admin.png)
